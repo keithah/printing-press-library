@@ -45,7 +45,7 @@ concurrency:
 
 jobs:
   tag:
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
 

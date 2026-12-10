@@ -11,7 +11,7 @@ on:
 jobs:
   verify:
     name: Require discovery skill semver bump
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     permissions:
       contents: read
 
